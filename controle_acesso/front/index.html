@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Acesso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Controle de Acesso</h1>
+        <p>Sistema de monitoramento da escola</p>
+    </header>
+
+    <main>
+
+        <section class="resumo">
+            <div class="card">
+                <h3>Pessoas dentro</h3>
+                <p id="dentro">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Entradas hoje</h3>
+                <p id="entradas">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Saídas hoje</h3>
+                <p id="saidas">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Movimentações hoje</h3>
+                <p id="movimentacoes">0</p>
+            </div>
+        </section>
+
+        <section class="painel">
+            <h2>Últimas movimentações</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Categoria</th>
+                        <th>Tipo de acesso</th>
+                        <th>Data e hora</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lista-acessos">
+                    <tr>
+                        <td colspan="4">Carregando movimentações...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto Integrador - Sistema de Catraca Digital</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

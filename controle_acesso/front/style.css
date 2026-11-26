@@ -1,0 +1,169 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+
+body {
+    background: #f4f1e9;
+    color: #263d38;
+}
+
+/* CABEÇALHO */
+header {
+    background: #183b35;
+    color: #fffaf0;
+    padding: 45px 55px;
+    border-bottom: 5px solid #c6a66b;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+header p {
+    color: #c5d2c9;
+    font-size: 14px;
+}
+
+/* CONTEÚDO */
+main {
+    max-width: 1250px;
+    margin: 50px auto;
+    padding: 0 30px;
+}
+
+/* CARDS */
+.resumo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: #fffdf8;
+    padding: 30px 25px;
+    border-radius: 5px;
+    border: 1px solid #e8e0d1;
+    border-top: 4px solid #b99b61;
+    box-shadow: 0 8px 20px rgba(35, 55, 45, 0.04);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(35, 55, 45, 0.10);
+}
+
+.card h3 {
+    font-size: 13px;
+    color: #85877b;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card p {
+    font-size: 36px;
+    font-weight: 700;
+    color: #245348;
+}
+
+/* PAINEL */
+.painel {
+    background: #fffdf8;
+    padding: 35px;
+    border-radius: 5px;
+    border: 1px solid #e8e0d1;
+    box-shadow: 0 8px 25px rgba(35, 55, 45, 0.04);
+    overflow-x: auto;
+}
+
+.painel h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #244b40;
+    margin-bottom: 30px;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th, td {
+    padding: 19px;
+    text-align: left;
+    border-bottom: 1px solid #eee9df;
+}
+
+th {
+    background: #e9eee7;
+    color: #35594e;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+td {
+    color: #5b665e;
+    font-size: 14px;
+}
+
+tbody tr {
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background: #f5f3eb;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #8b8d7e;
+    font-size: 13px;
+    margin-top: 40px;
+    border-top: 1px solid #e4dfd3;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 900px) {
+    .resumo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .resumo {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 30px 25px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    main {
+        padding: 0 15px;
+    }
+
+    .painel {
+        padding: 20px;
+    }
+}
